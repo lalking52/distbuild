@@ -1,0 +1,24 @@
+.DS_Store
+**/.DS_Store
+
+# Local course metadata
+.group.yml
+
+# Go build/test artifacts
+*.test
+*.out
+coverage.out
+distbuild/api.test
+
+# Local Go caches
+distbuild/.gocache/
+distbuild/.gomodcache/
+
+# Integration test output
+distbuild/disttest/workdir/
+
+# Editor and OS noise
+.idea/
+.vscode/
+*.swp
+*.tmp
