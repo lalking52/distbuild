@@ -5,17 +5,19 @@
 .group.yml
 
 # Go build/test artifacts
+go.sum
 *.test
 *.out
 coverage.out
-distbuild/api.test
+api.test
 
 # Local Go caches
-distbuild/.gocache/
-distbuild/.gomodcache/
+.gocache/
+.gomodcache/
+distbuild/
 
 # Integration test output
-distbuild/disttest/workdir/
+disttest/workdir/
 
 # Editor and OS noise
 .idea/
